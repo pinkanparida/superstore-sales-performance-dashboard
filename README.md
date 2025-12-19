@@ -23,5 +23,5 @@ This project presents an interactive Tableau dashboard built to analyze sales pe
 ![Dashboard Screenshot](Screenshots/dashboard_preview.png)
 
 ## Tableau Public Link
-[View Dashboard on Tableau Public](https://public.tableau.com/app/profile/pinkan.parida/viz/SuperstoreSalesPerformanceDashboard_17661523392420/Dashboard)
+[View Dashboard on Tableau Public](https://public.tableau.com/app/profile/pinkan.parida/viz/SuperstoreSalesPerformanceDashboard_17661538625960/Dashboard)
 
