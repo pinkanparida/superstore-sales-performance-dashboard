@@ -30,14 +30,13 @@ It focuses on clarity, usability, and insight-driven storytelling.
 
 ---
 
-## 📸 Dashboard Preview
-_Add screenshots in the Screenshots folder and reference them here._
+## Dashboard Preview
+![Dashboard Screenshot](Screenshots/dashboard_preview.png)
 
 ---
 
-## 🔗 Live Dashboard
-👉 View on Tableau Public:  
-https://public.tableau.com/app/profile/pinkan.parida/viz/AnalyticsReportSuperstoreUSA_17662102652310/Dashboard
+## Tableau Public Link
+[View Dashboard on Tableau Public](PASTE_YOUR_TABLEAU_PUBLIC_LINK_HERE)
 ---
 
 ## 👤 Author
