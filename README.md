@@ -31,7 +31,7 @@ It focuses on clarity, usability, and insight-driven storytelling.
 ---
 
 ## Dashboard Preview
-![Dashboard Screenshot](Screenshots/dashboard_preview.png)
+![Dashboard Screenshot](Screenshot)
 
 ---
 
