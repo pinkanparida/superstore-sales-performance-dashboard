@@ -1,4 +1,4 @@
-# 📊 Analytics Report – Superstore (USA)
+# 📊 Analytics Report – Superstore (USA
 
 An interactive Tableau dashboard designed to analyze **Sales, Profit, and Number of Orders** using dynamic parameters, filters, and KPI cards.
 
