@@ -1,27 +1,46 @@
-# Superstore Sales Performance Dashboard
+# 📊 Analytics Report – Superstore (USA)
 
-## Overview
-This project presents an interactive Tableau dashboard built to analyze sales performance for the Superstore dataset. The dashboard enables users to explore key business metrics such as Sales, Profit, and Number of Orders across multiple dimensions.
+An interactive Tableau dashboard designed to analyze **Sales, Profit, and Number of Orders** using dynamic parameters, filters, and KPI cards.
 
-## Tools Used
+---
+
+## 🔍 Project Overview
+This dashboard enables users to explore Superstore performance across:
+- Regions
+- Categories & Sub-Categories
+- Time (Year & Month)
+
+It focuses on clarity, usability, and insight-driven storytelling.
+
+---
+
+## 🛠 Tools Used
 - Tableau
-- Excel (Data Preparation)
+- MS Excel (data understanding)
+- Superstore Dataset (USA)
 
-## Key Features
-- Interactive parameters to switch between Sales, Profit, and Number of Orders
-- Dynamic filters for Region and Year
-- Custom-designed KPI cards
-- Monthly trend analysis using line charts
-- Clean and insight-focused dashboard layout
+---
 
-## Key Insights
-- Identified sales and profit trends over time
-- Compared performance across regions and categories
-- Enabled flexible analysis through parameter-driven visuals
+## ✨ Key Features
+- Parameter-driven metric selection (Sales, Profit, #Orders)
+- Interactive filters for Region and Year
+- Custom KPI cards with trend indicators
+- Month-wise trend analysis
+- Clean and business-friendly dashboard layout
 
-## Dashboard Preview
-![Dashboard Screenshot](Screenshots/dashboard_preview.png)
+---
 
-## Tableau Public Link
-[View Dashboard on Tableau Public](https://public.tableau.com/app/profile/pinkan.parida/viz/SuperstoreSalesPerformanceDashboard_17661538625960/Dashboard)
+## 📸 Dashboard Preview
+_Add screenshots in the Screenshots folder and reference them here._
 
+---
+
+## 🔗 Live Dashboard
+👉 View on Tableau Public:  
+https://public.tableau.com/app/profile/pinkan.parida/viz/AnalyticsReportSuperstoreUSA_17662102652310/Dashboard
+---
+
+## 👤 Author
+**Pinkan Parida**  
+- GitHub: https://github.com/pinkanparida  
+- LinkedIn: https://www.linkedin.com/in/pinkan-parida/
