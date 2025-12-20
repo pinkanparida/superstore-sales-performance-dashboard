@@ -36,7 +36,7 @@ It focuses on clarity, usability, and insight-driven storytelling.
 ---
 
 ## Tableau Public Link
-[View Dashboard on Tableau Public](PASTE_YOUR_TABLEAU_PUBLIC_LINK_HERE)
+[View Dashboard on Tableau Public](https://public.tableau.com/app/profile/pinkan.parida/viz/AnalyticsReportSuperstoreUSA_17662102652310/Dashboard)
 ---
 
 ## 👤 Author
